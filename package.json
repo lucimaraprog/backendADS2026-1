@@ -1,0 +1,22 @@
+{
+  "name": "backendads2026-1",
+  "version": "1.0.0",
+  "description": "API para gerenciamento de cursos educacionais",
+  "keywords": [],
+  "homepage": "https://github.com/lucimaraprog/backendADS2026-1#readme",
+  "bugs": {
+    "url": "https://github.com/lucimaraprog/backendADS2026-1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucimaraprog/backendADS2026-1.git"
+  },
+  "license": "ISC",
+  "author": "Lucimara da Silva",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  }
+}
